@@ -4,7 +4,7 @@
 I am a 5th-year Computer Science Ph.D. candidate at the University of California, Irvine, in [Jing Zhang's lab](https://jingzhanglab.org/). My research sits at the intersection of machine learning and computational biology.
 
 - 🌱 Education:
-    - Ph.D. in Computer Science, [UC Irvine](https://uci.edu/), expected June 2027.
+    - Ph.D. candidate (5th year) in Computer Science, [UC Irvine](https://uci.edu/).
     - M.S. in Computer Science, UC Irvine, March 2022.
     - B.S. in Mathematics, [Tsinghua University](https://www.tsinghua.edu.cn/en/), June 2020.
 - 🔭 Research interests: spatial transcriptomics and spatial epigenomics, single-cell and spatial multi-omics, genomic and single-cell foundation models, perturbation modeling, and AI agents for biological data analysis.
