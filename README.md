@@ -14,7 +14,7 @@ I am a 5th-year Computer Science Ph.D. candidate at the University of California
     - [OmegaGenome](https://github.com/aicb-ZhangLabs/OmegaGenome): distilling large genomic language models into sub-million-parameter experts. Co-first author, Science Advances (under review). [Models](https://huggingface.co/explcre/omegagenome-distilled-students)
     - [CytoFlow](https://doi.org/10.1109/MedAI62885.2024.00034): single-cell signaling networks via flow optimization. First author, IEEE MedAI 2024. [Code](https://github.com/aicb-ZhangLabs/CytoFlow)
     - HiSPER: histology-guided, peak-level reconstruction of spatial ATAC-seq. First author, Briefings in Bioinformatics (under review).
-    - AtlasS2V: an organ atlas matters: predict 3D virtual tissue distributions from a single section. Co-author, CVPR 2027 (under review).
+    - An Organ Atlas Matters: predict 3D virtual tissue distributions from a single section. Co-author, CVPR 2027 (under review).
     - Also under review: BRIDGE (Cellular and Molecular Life Sciences).
     - In preparation: CellReprogrammer.
     - Full list on my [website](https://dyxddd.github.io/#full-publications) and [Google Scholar](https://scholar.google.com/citations?user=XwnxXacAAAAJ).
